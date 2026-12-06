@@ -1,13 +1,14 @@
 {
   "format": "stagesync-dependency-license-audit",
   "version": 1,
-  "packageLockSha256": "3264ed1a70700012af6893ad44d1d7a1cf3d838590eadfceeb94bdc1e94eb4ac",
+  "packageLockSha256": "635a4ab875757fe71581ff3936e4025578db3108a156e105f5ad99978a71369b",
   "scope": "All lock entries, with exact publisher notices for installed packages where provided. Platform-omitted optional entries use lock metadata.",
-  "lockEntries": 280,
-  "installedEntries": 225,
+  "lockEntries": 283,
+  "installedEntries": 228,
   "licenseCounts": {
     "MIT": 178,
     "Apache-2.0": 38,
+    "OFL-1.1": 3,
     "LGPL-3.0-or-later": 10,
     "Apache-2.0 AND LGPL-3.0-or-later AND MIT": 1,
     "Apache-2.0 AND LGPL-3.0-or-later": 3,
@@ -23,6 +24,7 @@
   "installedLicenseCounts": {
     "MIT": 157,
     "Apache-2.0": 26,
+    "OFL-1.1": 3,
     "Apache-2.0 AND LGPL-3.0-or-later AND MIT": 1,
     "Apache-2.0 AND LGPL-3.0-or-later": 1,
     "BlueOak-1.0.0": 2,
@@ -684,6 +686,63 @@
           "source": "node_modules/@eslint/plugin-kit/LICENSE",
           "file": "third-party-licenses/packages/eslint__plugin-kit@0.7.3/LICENSE",
           "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "kind": "publisher-notice"
+        }
+      ]
+    },
+    {
+      "path": "node_modules/@fontsource/ibm-plex-mono",
+      "name": "@fontsource/ibm-plex-mono",
+      "version": "5.3.2",
+      "license": "OFL-1.1",
+      "installed": true,
+      "development": false,
+      "optional": false,
+      "repository": "git+https://github.com/fontsource/font-files.git",
+      "integrity": "sha512-FTiS2Eikv25AeMo5qslJhEAV4VWzREQE37VzgXCd3ekccNCGaegEhJdj+rPTvAIxNbshImF1GzOcLFQR9d6T/w==",
+      "notices": [
+        {
+          "source": "node_modules/@fontsource/ibm-plex-mono/LICENSE",
+          "file": "third-party-licenses/packages/fontsource__ibm-plex-mono@5.3.2/LICENSE",
+          "sha256": "23b0a9d0c6d3f140a0b77e483c5cfa6bba574325ef5cb189ed9f2fec4884533f",
+          "kind": "publisher-notice"
+        }
+      ]
+    },
+    {
+      "path": "node_modules/@fontsource/ibm-plex-sans",
+      "name": "@fontsource/ibm-plex-sans",
+      "version": "5.3.1",
+      "license": "OFL-1.1",
+      "installed": true,
+      "development": false,
+      "optional": false,
+      "repository": "git+https://github.com/fontsource/font-files.git",
+      "integrity": "sha512-hoPG0UApEs3Ih291ylTaf0nRsX8XJOC6xixDJrjyycEUtsNaEG7u4d2YSljBtxfeMtyBJYITGZXq2ssa1J4nQA==",
+      "notices": [
+        {
+          "source": "node_modules/@fontsource/ibm-plex-sans/LICENSE",
+          "file": "third-party-licenses/packages/fontsource__ibm-plex-sans@5.3.1/LICENSE",
+          "sha256": "d0283623ef57e722fd0eb688a8041589670c608ab780cd3612d06ba6f153d3fd",
+          "kind": "publisher-notice"
+        }
+      ]
+    },
+    {
+      "path": "node_modules/@fontsource/ibm-plex-sans-hebrew",
+      "name": "@fontsource/ibm-plex-sans-hebrew",
+      "version": "5.3.1",
+      "license": "OFL-1.1",
+      "installed": true,
+      "development": false,
+      "optional": false,
+      "repository": "git+https://github.com/fontsource/font-files.git",
+      "integrity": "sha512-EGs8jyACO9LWGn9fagf+fYO35ofs7i+LksMjiDMFHnpvFrIdGHwYctoOB7KxvYuwLfs0JdUmNhe+Q8h2QXMzgg==",
+      "notices": [
+        {
+          "source": "node_modules/@fontsource/ibm-plex-sans-hebrew/LICENSE",
+          "file": "third-party-licenses/packages/fontsource__ibm-plex-sans-hebrew@5.3.1/LICENSE",
+          "sha256": "4f1931d64d9f7d035c7f03707650e2620ac1f6208bd9941c043f0db311a8130e",
           "kind": "publisher-notice"
         }
       ]
